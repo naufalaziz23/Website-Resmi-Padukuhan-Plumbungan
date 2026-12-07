@@ -39,3 +39,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw original media (not served; compressed versions live in fasilitas, umkm, perangkat, plumbungan)
+/public/kerajinan/
+/public/images/Gapura_ nama plumbungan/
+/public/images/Perangkat Padukuhan/
+/public/images/Pertanian/
+/public/images/balai padukuhan /
+/public/images/gardu ronda/
+/public/images/gumregah/
+/public/images/ingkung/
+/public/images/kakao/
+/public/images/masjid al ikhlas/
+/public/images/potensi Plumbungan/
+/public/images/umkm bakso /
+/public/images/umkm mie gober/
+/public/images/umkm piwah/
+/public/images/village-gallery/
