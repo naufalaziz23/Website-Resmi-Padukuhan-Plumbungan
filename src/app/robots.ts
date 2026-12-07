@@ -1,16 +1,10 @@
-import { MetadataRoute } from "next";
+import type { MetadataRoute } from "next";
+
+const baseUrl = "https://website-resmi-padukuhan-plumbungan.vercel.app";
 
 export default function robots(): MetadataRoute.Robots {
-  const BASE_URL = "https://padukuhanplumbungan.go.id"; // [GANTI] dengan URL domain asli
-
   return {
-    rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-      },
-    ],
-    sitemap: `${BASE_URL}/sitemap.xml`,
-    host: BASE_URL,
+    rules: { userAgent: "*", allow: "/" },
+    sitemap: `${baseUrl}/sitemap.xml`,
   };
 }

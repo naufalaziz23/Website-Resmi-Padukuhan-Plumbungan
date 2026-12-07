@@ -10,7 +10,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://padukuhanplumbungan.go.id"), // [GANTI] dengan domain asli
+  metadataBase: new URL("https://website-resmi-padukuhan-plumbungan.vercel.app"),
   icons: {
     icon: "/images/plumbungan/Logo Padukuhan Plumbungan.png",
   },
