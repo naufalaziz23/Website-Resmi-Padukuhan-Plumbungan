@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/fasilitas",
     "/potensi/umkm",
     "/galeri",
+    "/lokasi",
     "/kontak",
   ];
 

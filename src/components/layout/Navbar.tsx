@@ -20,6 +20,7 @@ const navigation: NavItem[] = [
   { name: 'Fasilitas', href: '/fasilitas' },
   { name: 'Potensi', href: '/potensi/umkm' },
   { name: 'Galeri', href: '/galeri' },
+  { name: 'Lokasi', href: '/lokasi' },
   { name: 'Kontak', href: '/kontak' },
 ];
 

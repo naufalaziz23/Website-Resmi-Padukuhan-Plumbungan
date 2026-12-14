@@ -17,6 +17,7 @@ const quickLinks = [
   { name: 'Profil Padukuhan', href: '/profil' },
   { name: 'Fasilitas', href: '/fasilitas' },
   { name: 'Galeri', href: '/galeri' },
+  { name: 'Maps Lokasi', href: '/lokasi' },
   { name: 'Kontak', href: '/kontak' },
 ];
 
