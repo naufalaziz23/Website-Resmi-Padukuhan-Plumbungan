@@ -62,12 +62,12 @@ export default function ProfilPage() {
     {
       role: governmentOfficers.lpmp.ketua.position,
       name: governmentOfficers.lpmp.ketua.name,
-      photo: "",
+      photo: governmentOfficers.lpmp.ketua.photo,
     },
     {
       role: governmentOfficers.takmir.ketua.position,
       name: governmentOfficers.takmir.ketua.name,
-      photo: "",
+      photo: governmentOfficers.takmir.ketua.photo,
     },
     {
       role: governmentOfficers.linmas.komandan.position,

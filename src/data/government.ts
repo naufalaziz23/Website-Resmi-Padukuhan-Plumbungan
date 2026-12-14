@@ -63,7 +63,7 @@ export const governmentOfficers = {
     ketua: {
       name: 'Mardiana',
       position: 'Ketua TP PKK',
-      photo: '',
+      photo: '/images/perangkat/pkk-mardiana.jpg',
     },
     pengurusCount: 5,
     anggotaCount: 55,
@@ -83,7 +83,7 @@ export const governmentOfficers = {
     ketua: {
       name: 'Syah Reza Fahlevi',
       position: 'Ketua Karang Taruna',
-      photo: '',
+      photo: '/images/perangkat/karang-taruna-reza.jpg',
     },
     pengurusCount: 12,
     anggotaCount: 50,
@@ -97,7 +97,7 @@ export const governmentOfficers = {
     ketua: {
       name: 'Karyanto',
       position: 'Ketua Kelompok Tani',
-      photo: '',
+      photo: '/images/perangkat/kelompok-tani-karyanto.jpg',
     },
     pengurusCount: 10,
     description:
@@ -109,6 +109,7 @@ export const governmentOfficers = {
     ketua: {
       name: 'Suyatno',
       position: 'Ketua LPMP',
+      photo: '/images/perangkat/lpmp-suyatno.jpg',
     },
     pengurusCount: 3,
     anggota: 'Seluruh warga Plumbungan',
@@ -133,6 +134,7 @@ export const governmentOfficers = {
     ketua: {
       name: 'Ero Pranytri',
       position: 'Ketua Takmir Masjid',
+      photo: '/images/perangkat/takmir-ero.jpg',
     },
     description:
       'Pengurus kegiatan keagamaan dan kemakmuran masjid di lingkungan Padukuhan Plumbungan.',
