@@ -5,6 +5,16 @@ import { profileData, dukuhData } from "@/data/profile";
 import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { ContactForm } from "@/components/shared/ContactForm";
 
+function InstagramIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
+}
+
 export const metadata: Metadata = {
   title: "Kontak & Aduan",
   description: "Hubungi Pemerintah Padukuhan Plumbungan untuk informasi dan pengaduan warga.",
@@ -33,6 +43,7 @@ export default function KontakPage() {
                 },
                 { icon: Phone, title: "Telepon / WhatsApp", content: dukuhData.phone },
                 { icon: Mail, title: "Email", content: "padukuhanplumbungan@gmail.com" },
+                { icon: InstagramIcon, title: "Instagram", content: "@kampungemasterdepan" },
               ].map((info) => {
                 const Icon = info.icon;
                 return (
@@ -49,19 +60,26 @@ export default function KontakPage() {
               })}
             </div>
 
-            {/* WhatsApp CTA */}
-            <a
-              href={`https://wa.me/${dukuhData.phone.replace(/\D/g, "")}?text=Halo%20Pak%20Dukuh%2C%20saya%20warga%20Padukuhan%20Plumbungan%20ingin%20berkonsultasi.`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 rounded-xl transition-colors mb-3"
-            >
-              <MessageCircle className="w-5 h-5" />
-              Chat WhatsApp Kepala Padukuhan
-            </a>
-
-            <div className="text-brand-muted text-xs text-center">
-              * Nomor WhatsApp di atas adalah placeholder. Ganti dengan nomor asli Kepala Padukuhan.
+            {/* WhatsApp & Instagram CTA */}
+            <div className="space-y-3">
+              <a
+                href={`https://wa.me/${dukuhData.phone.replace(/\D/g, "")}?text=Halo%20Pak%20Dukuh%2C%20saya%20warga%20Padukuhan%20Plumbungan%20ingin%20berkonsultasi.`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 rounded-xl transition-colors"
+              >
+                <MessageCircle className="w-5 h-5" />
+                Chat WhatsApp Kepala Padukuhan
+              </a>
+              <a
+                href="https://www.instagram.com/kampungemasterdepan?evlk=MTR1MmNhOHRnODRsYg=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-2 w-full bg-[#1C4527] hover:bg-[#166534] text-white font-semibold py-3 rounded-xl transition-colors"
+              >
+                <InstagramIcon className="w-5 h-5" />
+                Instagram @kampungemasterdepan
+              </a>
             </div>
           </div>
 

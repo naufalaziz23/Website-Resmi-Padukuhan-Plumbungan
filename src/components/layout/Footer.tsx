@@ -2,6 +2,16 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { MapPin, Phone, Mail } from 'lucide-react';
 
+function InstagramIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+      <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  );
+}
+
 const quickLinks = [
   { name: 'Beranda', href: '/' },
   { name: 'Profil Padukuhan', href: '/profil' },
@@ -41,11 +51,18 @@ export function Footer() {
               Portal informasi resmi Padukuhan Plumbungan, Kalurahan Putat, Kapanewon Patuk,
               Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta.
             </p>
-            {/* Social Media — [GANTI] dengan URL media sosial asli */}
+            {/* Social Media */}
             <div className="flex items-center gap-3">
-              <a href="#" className="w-8 h-8 rounded-full bg-white/10 hover:bg-brand-green flex items-center justify-center transition-colors text-xs font-bold" aria-label="Facebook">f</a>
-              <a href="#" className="w-8 h-8 rounded-full bg-white/10 hover:bg-brand-green flex items-center justify-center transition-colors text-xs font-bold" aria-label="Instagram">ig</a>
-              <a href="#" className="w-8 h-8 rounded-full bg-white/10 hover:bg-brand-green flex items-center justify-center transition-colors text-xs font-bold" aria-label="YouTube">yt</a>
+              <a
+                href="https://www.instagram.com/kampungemasterdepan?evlk=MTR1MmNhOHRnODRsYg=="
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/10 hover:bg-brand-green text-white transition-colors text-xs font-medium"
+                aria-label="Instagram Kampung Emas Terdepan"
+              >
+                <InstagramIcon className="w-4 h-4" />
+                <span>@kampungemasterdepan</span>
+              </a>
             </div>
           </div>
 
