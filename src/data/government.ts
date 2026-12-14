@@ -144,7 +144,7 @@ export const governmentOfficers = {
     komandan: {
       name: 'Purwanto',
       position: 'Komandan Linmas (Ndanlinmas)',
-      photo: '',
+      photo: '/images/perangkat/linmas-purwanto.jpg',
     },
     memberCount: 5,
     garduRondaCount: 3,
