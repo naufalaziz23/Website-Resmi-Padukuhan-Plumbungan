@@ -105,8 +105,8 @@ export function Footer() {
               <li className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-brand-green flex-shrink-0" />
                 {/* [GANTI] Email resmi padukuhan */}
-                <a href="mailto:plumbungan.putat@gmail.com" className="text-gray-400 hover:text-white text-sm transition-colors">
-                  plumbungan.putat@gmail.com
+                <a href="mailto:padukuhanplumbungan@gmail.com" className="text-gray-400 hover:text-white text-sm transition-colors">
+                  padukuhanplumbungan@gmail.com
                 </a>
               </li>
             </ul>

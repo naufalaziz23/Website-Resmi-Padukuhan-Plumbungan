@@ -32,7 +32,7 @@ export default function KontakPage() {
                   content: `${profileData.fullName}, ${profileData.kelurahan}, ${profileData.kecamatan}, ${profileData.kabupaten}, ${profileData.provinsi} ${profileData.postalCode}`,
                 },
                 { icon: Phone, title: "Telepon / WhatsApp", content: dukuhData.phone },
-                { icon: Mail, title: "Email", content: "plumbungan.putat@gmail.com" },
+                { icon: Mail, title: "Email", content: "padukuhanplumbungan@gmail.com" },
               ].map((info) => {
                 const Icon = info.icon;
                 return (

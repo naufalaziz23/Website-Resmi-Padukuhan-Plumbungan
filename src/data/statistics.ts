@@ -9,15 +9,15 @@ export const statisticsData: StatisticsData = {
   // Data Resmi Monografi 2026
   population: {
     male: 204,
-    female: 191, // 395 total - 204 laki-laki
-    total: 395,
+    female: 188, // 392 total - 204 laki-laki
+    total: 392,
   },
-  households: 116, // 116 KK
+  households: 118, // 118 KK
   rt: 4, // RT 14, 15, 16, 17
   rw: 1, // RW 04
 
   // Catatan: Rincian kelompok usia, pendidikan, dan pekerjaan di bawah ini
-  // merupakan data ilustrasi proporsional dari total 395 jiwa (monografi tidak merinci per kategori)
+  // merupakan data ilustrasi proporsional dari total 392 jiwa (monografi tidak merinci per kategori)
   ageGroups: [
     { label: '0-5 tahun', value: 28 },
     { label: '6-11 tahun', value: 36 },
