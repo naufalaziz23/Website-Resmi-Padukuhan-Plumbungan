@@ -20,12 +20,38 @@ export default function GaleriPage() {
   return (
     <PageLayout>
       <PageHeader
-        title="Galeri Foto"
-        description="Dokumentasi kegiatan dan momen berharga Padukuhan Plumbungan."
+        title="Galeri Foto & Video"
+        description="Dokumentasi foto kegiatan, fasilitas, potensi warga, dan video Padukuhan Plumbungan."
         breadcrumbs={[{ name: "Galeri" }]}
       />
 
       <div className="container-custom py-12 md:py-16">
+        {/* Featured Video */}
+        <div className="mb-12 bg-[#F8FAF5] border border-[#DCE9DF] rounded-2xl p-5 sm:p-7">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
+            <div>
+              <h2 className="text-xl sm:text-2xl font-bold text-[#1D2B22]">
+                Profil & Potensi Padukuhan Plumbungan
+              </h2>
+            </div>
+            <span className="text-xs font-medium text-[#55665C]">
+              Durasi 05:18 · Klik untuk memutar
+            </span>
+          </div>
+          <div className="relative aspect-video w-full rounded-xl overflow-hidden bg-black border border-[#DCE9DF]">
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              poster="/images/plumbungan/sampul-video-promosi.jpg"
+              className="w-full h-full object-contain"
+            >
+              <source src="/videos/promosi-plumbungan.mp4" type="video/mp4" />
+              Browser Anda tidak mendukung pemutaran video HTML5.
+            </video>
+          </div>
+        </div>
+
         {/* Filter */}
         <div className="flex flex-wrap gap-2 mb-8">
           {galleryCategories.map((cat) => (
