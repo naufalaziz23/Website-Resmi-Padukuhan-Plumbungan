@@ -22,23 +22,23 @@ export const metadata: Metadata = {
     template: "%s | Padukuhan Plumbungan",
   },
   description:
-    "Portal informasi resmi Padukuhan Plumbungan, Kalurahan Putat, Kapanewon Patuk, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Menyajikan berita, agenda, layanan warga, statistik, dan informasi pembangunan padukuhan.",
+    "Portal informasi resmi Padukuhan Plumbungan, Kalurahan Putat, Kapanewon Patuk, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Menyajikan profil padukuhan, fasilitas umum, potensi UMKM, galeri, peta lokasi, dan kontak resmi.",
   keywords: [
     "Padukuhan Plumbungan",
     "Putat",
     "Patuk",
     "Gunungkidul",
     "Yogyakarta",
-    "portal informasi desa",
-    "layanan warga",
-    "berita padukuhan",
+    "portal informasi padukuhan",
+    "UMKM Plumbungan",
+    "Kampung Emas Plumbungan",
   ],
   authors: [{ name: "Pemerintah Padukuhan Plumbungan" }],
   creator: "Padukuhan Plumbungan",
   openGraph: {
     type: "website",
     locale: "id_ID",
-    siteName: "Portal Informasi Padukuhan Plumbungan",
+    siteName: "Padukuhan Plumbungan",
     title: "Portal Informasi Padukuhan Plumbungan",
     description:
       "Portal informasi resmi Padukuhan Plumbungan, Kalurahan Putat, Kapanewon Patuk, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta.",
@@ -61,22 +61,31 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "GovernmentOrganization",
-              name: "Padukuhan Plumbungan",
-              description:
-                "Portal informasi resmi Padukuhan Plumbungan, Kalurahan Putat, Kapanewon Patuk, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta.",
-              url: "https://padukuhanplumbungan.go.id",
-              address: {
-                "@type": "PostalAddress",
-                streetAddress: "Padukuhan Plumbungan, Kalurahan Putat",
-                addressLocality: "Kapanewon Patuk",
-                addressRegion: "Daerah Istimewa Yogyakarta",
-                postalCode: "55862",
-                addressCountry: "ID",
+            __html: JSON.stringify([
+              {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                name: "Padukuhan Plumbungan",
+                alternateName: "Portal Informasi Padukuhan Plumbungan",
+                url: "https://website-resmi-padukuhan-plumbungan.vercel.app/",
               },
-            }),
+              {
+                "@context": "https://schema.org",
+                "@type": "GovernmentOrganization",
+                name: "Padukuhan Plumbungan",
+                description:
+                  "Portal informasi resmi Padukuhan Plumbungan, Kalurahan Putat, Kapanewon Patuk, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta.",
+                url: "https://website-resmi-padukuhan-plumbungan.vercel.app/",
+                address: {
+                  "@type": "PostalAddress",
+                  streetAddress: "Padukuhan Plumbungan, Kalurahan Putat",
+                  addressLocality: "Kapanewon Patuk",
+                  addressRegion: "Daerah Istimewa Yogyakarta",
+                  postalCode: "55862",
+                  addressCountry: "ID",
+                },
+              },
+            ]),
           }}
         />
         <MotionProvider>{children}</MotionProvider>
